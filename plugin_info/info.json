@@ -13,8 +13,8 @@
 	"author": "Loïc",
 	"require": "4.3",
 	"category": "security",
-	"changelog": "https://doc.jeedom.com/#language#/plugins/security/alarm/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/security/alarm/",
+	"changelog": "https://doc.jeedom.com/plugins/security/alarm/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/security/alarm/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -32,6 +32,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/security/alarm/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/security/alarm/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/security/alarm/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/security/alarm/beta/#language#/"
 }
